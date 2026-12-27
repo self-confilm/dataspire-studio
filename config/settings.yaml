@@ -1,0 +1,31 @@
+# DataSpire Studio v3 Centralized Configuration
+project:
+  name: DataSpire Studio
+  version: "3.0.0"
+  schema_version: "3.0"
+  protocol_version: "3.0"
+
+server:
+  host: "127.0.0.1"
+  port: 8765
+  log_level: "INFO"
+  json_logs: false
+
+guardrails:
+  max_subsidy_ratio: 0.15
+  min_positive_ev_brl: 2.0
+  min_sample_for_ab: 30
+  sql_max_rows: 1000
+  sql_timeout_sec: 10.0
+
+ml:
+  train_range: ["2017-01-01", "2018-01-01"]
+  validation_range: ["2018-01-01", "2018-04-01"]
+  test_range: ["2018-04-01", "2018-09-01"]
+  calibration: "oof_platt_5fold"
+
+deepseek:
+  base_url: "https://api.deepseek.com"
+  default_model: "deepseek-chat"
+  max_tool_rounds: 4
+  nl2sql_max_retries: 3

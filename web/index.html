@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DataSpire Studio — 全链路电商增长与实时决策智能平台</title>
+  <link rel="stylesheet" href="/static/css/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">DS</div>
+        <div>
+          <div class="brand-title">DataSpire Studio</div>
+          <div class="brand-sub">v3.0 · SQL + ML/Causal + DeepSeek</div>
+        </div>
+      </div>
+
+      <nav class="nav-menu" id="nav-menu">
+        <button class="nav-item active" data-view="overview">📊 经营大盘 Overview</button>
+        <button class="nav-item" data-view="customers">👥 客户分层 RFM &amp; Cohort</button>
+        <button class="nav-item" data-view="operations">🚚 履约漏斗 &amp; 异常雷达</button>
+        <button class="nav-item" data-view="experiments">🧪 归因拆解 &amp; A/B 实验</button>
+        <button class="nav-item" data-view="forecast_geo">📈 需求预测 &amp; 地理热力</button>
+        <button class="nav-item" data-view="causal_basket">🧬 因果推断 &amp; 弹性/关联</button>
+        <button class="nav-item" data-view="decision">⚡ 实时决策 HUD &amp; 风控模型</button>
+        <button class="nav-item" data-view="sql_ai">🧠 SQL 工作台 &amp; DeepSeek AI</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="health-badge" id="health-badge">
+          <span class="dot"></span>
+          <span id="health-text">正在连接数仓...</span>
+        </div>
+        <button class="btn-export" id="btn-export-report">📄 导出商业报告 (HTML)</button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h1 id="page-title">经营大盘 Overview</h1>
+          <p id="page-subtitle">真实公开 Olist 10 万级 9 表电商数仓 · 实时 SQL 与机器学习驱动</p>
+        </div>
+        <div class="topbar-meta" id="topbar-meta"></div>
+      </header>
+
+      <section id="view-container" class="view-container">
+        <div class="loading-box">正在加载数据...</div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

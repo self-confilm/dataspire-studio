@@ -1,0 +1,16 @@
+services:
+  dataspire:
+    build: .
+    container_name: dataspire-studio-v3
+    ports:
+      - "${PORT:-8765}:8765"
+    environment:
+      - DEEPSEEK_API_KEY=${DEEPSEEK_API_KEY:-}
+      - DEEPSEEK_BASE_URL=${DEEPSEEK_BASE_URL:-https://api.deepseek.com}
+      - DEEPSEEK_MODEL=${DEEPSEEK_MODEL:-deepseek-chat}
+      - DATASPIRE_LOG_LEVEL=${DATASPIRE_LOG_LEVEL:-INFO}
+      - DATASPIRE_JSON_LOGS=1
+    volumes:
+      - ./data:/app/data
+      - ./config:/app/config:ro
+    restart: unless-stopped

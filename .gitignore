@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Raw downloaded data & compiled SQLite DB (reproducible via ETL)
+data/raw/*.csv
+data/warehouse/*.db
+data/warehouse/*.db-wal
+data/warehouse/*.db-shm
+data/models/*.pkl
+data/models/*.json
+data/reports/*.html
+data/reports/*.md
+data/reports/*.png
+
+# Secrets
+.env
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
